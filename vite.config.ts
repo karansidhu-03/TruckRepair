@@ -3,14 +3,7 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  plugins: [
-    tanstackStart({
-      server: {
-        entry: "server",
-      },
-    }),
-    tailwindcss(),
-  ],
+  plugins: [tanstackStart(), tailwindcss()],
   resolve: {
     tsconfigPaths: true,
     alias: {
