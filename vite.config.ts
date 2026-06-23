@@ -4,7 +4,7 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  plugins: [tsconfigPaths(), tanstackStart(), tailwindcss()],
+  plugins: [tsconfigPaths(), tanstackStart(), nitro(), tailwindcss()],
   resolve: {
     alias: {
       "@": "/src",
