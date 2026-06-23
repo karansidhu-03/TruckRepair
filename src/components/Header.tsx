@@ -38,7 +38,9 @@ export function Header() {
               to={n.to}
               activeOptions={{ exact: true }}
               activeProps={{ className: "text-[var(--navy)] font-bold" }}
-              inactiveProps={{ className: "text-foreground/80 hover:text-[var(--navy)]" }}
+              inactiveProps={{
+                className: "text-foreground/80 hover:text-[var(--navy)]",
+              }}
               className="text-sm font-medium transition-colors"
             >
               {n.label}
@@ -46,16 +48,27 @@ export function Header() {
           ))}
         </nav>
 
-        <a href={`tel:${TEL}`} className="btn-safety hidden md:inline-flex !py-2.5 !px-4 text-sm">
+        <a
+          href={`tel:${TEL}`}
+          className="btn-safety hidden md:inline-flex !py-2.5 !px-4 text-sm"
+        >
           <Phone className="h-4 w-4" />
           Call for Roadside Assistance
         </a>
 
-        <a href={`tel:${TEL}`} className="md:hidden grid place-items-center h-10 w-10 rounded-md bg-[var(--safety)] text-[oklch(0.15_0.04_260)]" aria-label="Call now">
+        <a
+          href={`tel:${TEL}`}
+          className="md:hidden grid place-items-center h-10 w-10 rounded-md bg-[var(--safety)] text-[oklch(0.15_0.04_260)]"
+          aria-label="Call now"
+        >
           <Phone className="h-5 w-5" />
         </a>
 
-        <button onClick={() => setOpen((v) => !v)} className="lg:hidden grid place-items-center h-10 w-10 rounded-md border border-border" aria-label="Menu">
+        <button
+          onClick={() => setOpen((v) => !v)}
+          className="lg:hidden grid place-items-center h-10 w-10 rounded-md border border-border"
+          aria-label="Menu"
+        >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>

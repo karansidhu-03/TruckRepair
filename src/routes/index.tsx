@@ -52,7 +52,7 @@ function Index() {
             Dispatching Now · Calgary & Area
           </div>
           <h1 className="mt-5 max-w-3xl text-4xl md:text-6xl font-extrabold leading-[1.05]">
-            On-Site Truck & Trailer Repair —
+            A&R Truck & Trailer Repair —
             <span className="text-[var(--safety)]"> Wherever You Need Us.</span>
           </h1>
           <p className="mt-5 max-w-2xl text-base md:text-lg text-white/85 leading-relaxed">
@@ -65,7 +65,7 @@ function Index() {
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-white/95 px-5 py-2.5 text-base font-semibold text-[var(--navy)] shadow-md backdrop-blur-sm transition-all duration-200 hover:bg-[var(--safety)] hover:text-[oklch(0.15_0.04_260)] hover:scale-[1.02] hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-white/95 px-5 py-2.5 text-base font-semibold text-[var(--navy)] shadow-md backdrop-blur-sm transition-all duration-200 hover:bg-[var(--navy)] hover:text-white hover:scale-[1.02] hover:shadow-lg"
             >
               <FileText className="h-5 w-5" /> Request a Quote
             </Link>
